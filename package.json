@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-clipper",
-	"version": "0.5.0",
+	"version": "0.5.1",
 	"description": "Unofficial web clipper for AppFlowy.",
 	"bin": {
 		"obsidian-clipper": "./dist/cli.cjs"
